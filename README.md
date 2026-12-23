@@ -1,46 +1,21 @@
-# Muqaddas Alam
-### Web Developer · Programmer · Cybersecurity Enthusiast
+# 💫 Hi 👋, I'm Muqaddas Alam!
 
-Building modern web experiences with clean code, creative thinking, and a passion for technology.
+💻 **Web Developer | Programmer | Cybersecurity Enthusiast**
 
----
+📧 Email Me 👉 [**muqaddasalm999@gmail.com**](mailto:muqaddasalm999@gmail.com) for collaborations, projects, or professional inquiries.
 
-### ABOUT ME
+- 🌐 Interested in Frontend & Backend Development.
+- 💻 Working with C, C++, Python, and JavaScript.
+- ⚙️ Exploring React.js, Node.js, and Express.js.
+- 🔐 Passionate about Cybersecurity and Software Development.
+- 🚀 Building projects and turning ideas into reality.
+- 📚 Always learning, experimenting, and improving.
 
-I'm a developer interested in creating functional, responsive, and user-focused web applications. I work with both frontend and backend technologies and enjoy exploring software development, cybersecurity, and emerging technologies.
+✨ *Learning, building, and growing through code.*
 
-- Developing full-stack web applications.
-- Exploring modern JavaScript technologies.
-- Practicing programming and problem-solving.
-- Continuously learning and improving my technical skills.
+## 🔗 Let's Connect!
 
-### TECHNICAL SKILLS
-
-**Languages**  
-C · C++ · Python · JavaScript
-
-**Frontend**  
-HTML5 · CSS3 · JavaScript · React.js
-
-**Backend**  
-Node.js · Express.js
-
-**Tools**  
-Git · GitHub · Visual Studio Code
-
-### CURRENT FOCUS
-
-Full-Stack Development · Software Engineering · Cybersecurity
-
-### CONNECT WITH ME
-
-**Email:** muqaddasalm999@gmail.com
-
-Open to collaboration, creative ideas, and meaningful development projects.
-
----
-
-**CODE • BUILD • INNOVATE**
+I'm always interested in connecting with developers, sharing ideas, exploring technologies, and collaborating on creative projects.
  
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/61559834677315) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/muqaddasdigital_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/muqaddas-alam-405194312) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/muqaddasalam999) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:muqaddasalam999@gmail.com) 
